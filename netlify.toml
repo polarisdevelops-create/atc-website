@@ -1,0 +1,5 @@
+# Netlify: publish only the built launch site. Internal files (src/, draft/, tools/,
+# content/, *.md) stay out of the deploy. Pages are pre-built; run tools/build.py locally.
+[build]
+  publish = "public"
+  command = ""

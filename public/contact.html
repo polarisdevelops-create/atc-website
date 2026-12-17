@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a Bid | American Turnkey Construction</title>
+  <meta name="description" content="Request a bid from American Turnkey Construction for multifamily, student housing, single-family rental, capex or new construction work. Projects from $1,500.">
+  
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="American Turnkey Construction, home">
+        <img class="brand__logo" src="assets/img/logo-mark.svg" alt="" width="75" height="40">
+        <span class="brand__name">American Turnkey<small>Construction</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="site-nav__list">
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+        <div class="site-nav__actions">
+          <a class="phone-link" href="tel:+16152909484">615-290-9484</a>
+          <a class="btn btn--primary" href="contact.html" aria-current="page">Request a Bid</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="section" aria-labelledby="page-title" style="padding-bottom: var(--s6);">
+      <div class="container">
+        <p class="label">Request a bid</p>
+        <h1 id="page-title" style="font-size: clamp(2.4rem, 5.5vw, 3.6rem); max-width: 18ch;">Tell us about the property.</h1>
+        <p style="max-width: 620px; color: var(--muted); font-size: 1.08em;">We'll review what you send, set up a site visit, and come back with a scope, schedule and budget. Projects from $1,500.</p>
+      </div>
+    </section>
+
+    <section class="section section--concrete" style="padding-top: var(--s7);" aria-label="Request form and contact details">
+      <div class="container form-layout">
+
+        <form class="form-card js-validate js-bid-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+
+          <input type="hidden" name="_subject" value="New request from americanturnkeyconstruction.com">
+          <p class="visually-hidden" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+
+          <fieldset class="choice-group">
+            <legend>What do you need?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="request_type" value="bid" checked><span>A bid</span></label>
+              <label class="choice"><input type="radio" name="request_type" value="warranty"><span>Warranty claim</span></label>
+              <label class="choice"><input type="radio" name="request_type" value="trade-partner"><span>Trade partner</span></label>
+            </div>
+          </fieldset>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" autocomplete="organization">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel">
+            </div>
+          </div>
+
+          <!-- Bid -->
+          <div data-show-for="bid">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="role">Your role</label>
+                <select id="role" name="role">
+                  <option value="">Select one</option>
+                  <option>Asset manager</option>
+                  <option>Owner / operator</option>
+                  <option>Developer</option>
+                  <option>Property manager</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="project_type">Project type</label>
+                <select id="project_type" name="project_type" data-required-for="bid">
+                  <option value="">Select one</option>
+                  <option>Multifamily / student housing capex</option>
+                  <option>SFR / BTR renovation</option>
+                  <option>Exterior or site work</option>
+                  <option>Mixed-use / commercial</option>
+                  <option>BTR new construction</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="location">Property city and state</label>
+                <input id="location" name="location" type="text" placeholder="e.g. Nashville, TN" data-required-for="bid">
+              </div>
+              <div class="form-field">
+                <label for="units">Units or homes <span class="hint">(if known)</span></label>
+                <input id="units" name="units" type="number" min="1" inputmode="numeric">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="budget">Budget range</label>
+                <select id="budget" name="budget">
+                  <option value="">Not sure yet</option>
+                  <option>$1,500 – $25,000</option>
+                  <option>$25,000 – $250,000</option>
+                  <option>$250,000 – $1M</option>
+                  <option>$1M – $5M</option>
+                  <option>$5M+</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="timeline">When do you want to start?</label>
+                <select id="timeline" name="timeline">
+                  <option value="">Select one</option>
+                  <option>Within 30 days</option>
+                  <option>1–3 months</option>
+                  <option>3–6 months</option>
+                  <option>Just budgeting</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="plans">Link to plans, photos or a scope <span class="hint">(Dropbox, Google Drive, etc.)</span></label>
+              <input id="plans" name="plans_link" type="url" placeholder="https://">
+            </div>
+          </div>
+
+          <!-- Warranty -->
+          <div data-show-for="warranty">
+            <div class="form-field">
+              <label for="warranty_property">Property and unit</label>
+              <input id="warranty_property" name="warranty_property" type="text" data-required-for="warranty">
+            </div>
+          </div>
+
+          <!-- Trade partner -->
+          <div data-show-for="trade-partner">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="trade">Trade</label>
+                <input id="trade" name="trade" type="text" placeholder="e.g. flooring, painting, HVAC" data-required-for="trade-partner">
+              </div>
+              <div class="form-field">
+                <label for="markets">Markets you cover</label>
+                <input id="markets" name="markets" type="text" placeholder="e.g. Nashville, Atlanta">
+              </div>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Details</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+
+          <button class="btn btn--primary" type="submit">Send request</button>
+          <p class="form-status" role="status" hidden></p>
+        </form>
+
+        <aside class="contact-aside" aria-label="Contact details">
+          <dl>
+            <div><dt>Phone</dt><dd><a href="tel:+16152909484">615-290-9484</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:seth@americanturnkey.com">seth@americanturnkey.com</a></dd></div>
+            <div><dt>Office</dt><dd>Nashville, TN</dd></div>
+            <div><dt>Markets</dt><dd>Nashville, Atlanta, Huntsville and the Sunbelt</dd></div>
+          </dl>
+          <div class="callout">
+            <h3>What happens next</h3>
+            <ol class="ticks" style="margin: 0;">
+              <li>We review your request and call you.</li>
+              <li>We walk the property and review your plans.</li>
+              <li>You get a scope, schedule and budget.</li>
+            </ol>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html" aria-label="American Turnkey Construction, home">
+            <img class="brand__logo" src="assets/img/logo-mark-white.svg" alt="" width="75" height="40">
+            <span class="brand__name">American Turnkey<small>Construction</small></span>
+          </a>
+          <p>Build Smart. Build Strong. Build Turnkey.</p>
+          <p>Licensed general contractor in TN, GA, SC &amp; AL.<br>Fully insured.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Services</h2>
+          <ul>
+            <li><a href="services.html#multifamily-capex">Multifamily &amp; Student Housing</a></li>
+            <li><a href="services.html#sfr-renovation">SFR &amp; BTR Renovation</a></li>
+            <li><a href="services.html#exterior-site">Exterior &amp; Site</a></li>
+            <li><a href="services.html#mixed-use">Mixed-Use &amp; Commercial</a></li>
+            <li><a href="services.html#btr-new-construction">BTR New Construction</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Company</h2>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html#warranty">Warranty</a></li>
+            <li><a href="contact.html?type=trade-partner">Trade Partners</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="tel:+16152909484">615-290-9484</a></li>
+            <li><a href="mailto:seth@americanturnkey.com">seth@americanturnkey.com</a></li>
+            <li>Nashville, TN</li>
+            <li>Serving Nashville, Atlanta &amp; Huntsville</li>
+            
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p style="margin:0">© <span data-year>2026</span> American Turnkey Construction, LLC</p>
+        <p style="margin:0"><a href="privacy.html">Privacy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!--
+title: Request a Bid | American Turnkey Construction
+description: Request a bid from American Turnkey Construction for multifamily, student housing, single-family rental, capex or new construction work. Projects from $1,500.
+nav: contact
+-->
+  <main id="main">
+
+    <section class="section" aria-labelledby="page-title" style="padding-bottom: var(--s6);">
+      <div class="container">
+        <p class="label">Request a bid</p>
+        <h1 id="page-title" style="font-size: clamp(2.4rem, 5.5vw, 3.6rem); max-width: 18ch;">Tell us about the property.</h1>
+        <p style="max-width: 620px; color: var(--muted); font-size: 1.08em;">We'll review what you send, set up a site visit, and come back with a scope, schedule and budget. Projects from $1,500.</p>
+      </div>
+    </section>
+
+    <section class="section section--concrete" style="padding-top: var(--s7);" aria-label="Request form and contact details">
+      <div class="container form-layout">
+
+        <form class="form-card js-validate js-bid-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+<!--draft-->          <!-- [[TODO: replace YOUR_FORM_ID with the Formspree form ID after Seth creates the form]] --><!--/draft-->
+          <input type="hidden" name="_subject" value="New request from americanturnkeyconstruction.com">
+          <p class="visually-hidden" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+
+          <fieldset class="choice-group">
+            <legend>What do you need?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="request_type" value="bid" checked><span>A bid</span></label>
+              <label class="choice"><input type="radio" name="request_type" value="warranty"><span>Warranty claim</span></label>
+              <label class="choice"><input type="radio" name="request_type" value="trade-partner"><span>Trade partner</span></label>
+            </div>
+          </fieldset>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" autocomplete="organization">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel">
+            </div>
+          </div>
+
+          <!-- Bid -->
+          <div data-show-for="bid">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="role">Your role</label>
+                <select id="role" name="role">
+                  <option value="">Select one</option>
+                  <option>Asset manager</option>
+                  <option>Owner / operator</option>
+                  <option>Developer</option>
+                  <option>Property manager</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="project_type">Project type</label>
+                <select id="project_type" name="project_type" data-required-for="bid">
+                  <option value="">Select one</option>
+                  <option>Multifamily / student housing capex</option>
+                  <option>SFR / BTR renovation</option>
+                  <option>Exterior or site work</option>
+                  <option>Mixed-use / commercial</option>
+                  <option>BTR new construction</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="location">Property city and state</label>
+                <input id="location" name="location" type="text" placeholder="e.g. Nashville, TN" data-required-for="bid">
+              </div>
+              <div class="form-field">
+                <label for="units">Units or homes <span class="hint">(if known)</span></label>
+                <input id="units" name="units" type="number" min="1" inputmode="numeric">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="budget">Budget range</label>
+                <select id="budget" name="budget">
+                  <option value="">Not sure yet</option>
+                  <option>$1,500 – $25,000</option>
+                  <option>$25,000 – $250,000</option>
+                  <option>$250,000 – $1M</option>
+                  <option>$1M – $5M</option>
+                  <option>$5M+</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="timeline">When do you want to start?</label>
+                <select id="timeline" name="timeline">
+                  <option value="">Select one</option>
+                  <option>Within 30 days</option>
+                  <option>1–3 months</option>
+                  <option>3–6 months</option>
+                  <option>Just budgeting</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="plans">Link to plans, photos or a scope <span class="hint">(Dropbox, Google Drive, etc.)</span></label>
+              <input id="plans" name="plans_link" type="url" placeholder="https://">
+            </div>
+          </div>
+
+          <!-- Warranty -->
+          <div data-show-for="warranty">
+            <div class="form-field">
+              <label for="warranty_property">Property and unit</label>
+              <input id="warranty_property" name="warranty_property" type="text" data-required-for="warranty">
+            </div>
+          </div>
+
+          <!-- Trade partner -->
+          <div data-show-for="trade-partner">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="trade">Trade</label>
+                <input id="trade" name="trade" type="text" placeholder="e.g. flooring, painting, HVAC" data-required-for="trade-partner">
+              </div>
+              <div class="form-field">
+                <label for="markets">Markets you cover</label>
+                <input id="markets" name="markets" type="text" placeholder="e.g. Nashville, Atlanta">
+              </div>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Details</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+
+          <button class="btn btn--primary" type="submit">Send request</button>
+          <p class="form-status" role="status" hidden></p>
+        </form>
+
+        <aside class="contact-aside" aria-label="Contact details">
+          <dl>
+            <div><dt>Phone</dt><dd><a href="tel:+16152909484">615-290-9484</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:seth@americanturnkey.com">seth@americanturnkey.com</a></dd></div>
+            <div><dt>Office</dt><dd>Nashville, TN</dd></div>
+            <div><dt>Markets</dt><dd>Nashville, Atlanta, Huntsville and the Sunbelt</dd></div>
+          </dl>
+          <div class="callout">
+            <h3>What happens next</h3>
+            <ol class="ticks" style="margin: 0;">
+              <li>We review your request and call you.</li>
+              <li>We walk the property and review your plans.</li>
+              <li>You get a scope, schedule and budget.</li>
+            </ol>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
